@@ -64,6 +64,7 @@ To save the world from creating user accounts and installing software applicatio
 * [Whisper Web](https://whisperweb.dev/) - Transcribe audio and video to text in the browser with OpenAI's Whisper. Runs on-device, no login, 100+ languages.
 * [Vizz.fm](https://vizz.fm) - Browser-based music visualizer with customizable scenes and presets.
 * [Slant it](https://slantit.app) - Create catchy 3D product videos from screen recordings in few minutes.
+* [Micstest](https://micstest.com/en) - Free online microphone test with live levels, waveform, and local in-browser record-and-playback, with no signup or install. Not lab calibration or official certification; uses analytics and ads.
 
 
 ### Business and Finance
@@ -163,6 +164,7 @@ To save the world from creating user accounts and installing software applicatio
 * [Table Party](https://tableparty.io/) - Free browser party games. One person hosts, friends join with a room code on their phones. No ads, no accounts.
 * [Monteams](https://monteams.com) - Free Pokémon team builder that works without login. Plan teams, analyze type coverage, and optimize strategies for all generations from Red/Blue to Scarlet/Violet.
 * [Double Cross](https://everhall.ca) - A daily crossword where every clue has two answers of equal length; deduce which twin slot gets which, then seal the grid once. No ads or tracking, one static page.
+* [Dim Sum Shuffle](https://dimsumshuffle.com/en/) - Free Cantonese dim-sum 3D rotating match-three browser puzzle with no download, account, ads, or in-app purchases. Progress saves locally in the current browser only, with no cloud sync; uses Umami and Cloudflare analytics.
 
 ### Graphics, Image and Design
 
@@ -316,6 +318,7 @@ To save the world from creating user accounts and installing software applicatio
 * [WeGoWhen](https://wegowhen.com) - Finds the dates a group can travel together: everyone taps the days they are free and it ranks the consecutive date ranges that fit the most people. Days only, so no time-of-day scheduling.
 * [Zero Dollar Domains](https://arynjennen1989-stack.github.io/) - Live RDAP hunter for unused cheap TLD names plus a catalog of still-free domain and subdomain programs. No signup. Not an expired-.com dump.
 * [BarcodeGen](https://www.barcodegen.net) - Free online barcode generator supporting 35+ formats including Code 128, EAN-13, QR Code, and Data Matrix with bulk generation and PNG/SVG download.
+* [XZETO](https://xzeto.com/) - Free browser device testing for microphone, webcam, keyboard, mouse, speakers, and a self-reported pre-call checklist, with no signup or install. The checklist is self-reported rather than certified diagnostics; uses Microsoft Clarity analytics.
 
 
 ### Miscellaneous
