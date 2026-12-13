@@ -184,6 +184,7 @@ To save the world from creating user accounts and installing software applicatio
 * [Typing Words GIF](https://typingwordsgif.com/) - Free online typing text GIF maker. Type words, customize style, and export an animated GIF without login.
 * [IconKing](https://iconking.net) - Free browser-based Lottie animation tool. Preview .json and .lottie files, edit colors across all layers, and convert between formats. No account required.
 * [ShotFrame](https://tyr1105.github.io/shotframe/) - Free screenshot beautifier with gradient backgrounds, device frames, shadows, and HD PNG export. 100% browser-side.
+* [Offline GIF Editor](https://offlinegifeditor.com/) - 100% client-side GIF studio (crop, compress to Discord 256 KB / Slack 128 KiB, remove backgrounds, split, merge, blur, and WebCodecs MP4/WebP/APNG export) with zero server uploads and zero watermarks.
 
 
 ### Music, Radio and Podcasts
