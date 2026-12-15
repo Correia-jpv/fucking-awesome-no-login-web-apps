@@ -217,6 +217,7 @@ To save the world from creating user accounts and installing software applicatio
 * [BugMeNot](http://bugmenot.com/) - A platform for finding and sharing logins of different websites. It helps you find credentials for signing in into different websites.
 * [Cloverleaf](https://cloverleaf.app) - An open source app to replace your password manager without storing your passwords anywhere.
 * [MetadataRemover.ai](https://metadataremover.ai/) - Inspect, edit, remove, and verify supported metadata in images, PDFs, DOCX files, videos, and MP3 audio locally in the browser; no account required.
+* [AutoCat Token Scanner](https://autocatsol.com/scan/) - Reads a Solana mint's mint and freeze authorities, LP state and holder concentration from public data on one screen, without a wallet connection or an account; it describes what the contract can still do, not whether the token is a good buy.
 
 ### Programming Editors and IDEs
 
