@@ -186,6 +186,8 @@ To save the world from creating user accounts and installing software applicatio
 * [ShotFrame](https://tyr1105.github.io/shotframe/) - Free screenshot beautifier with gradient backgrounds, device frames, shadows, and HD PNG export. 100% browser-side.
 
 
+* [Play Color by Number](https://playcolorbynumber.com/) - 100% browser-local dual-engine (Pixel & Smooth Vector) color-by-number and Perler bead pattern studio with OKLab photo converter and printable PDFs.
+
 ### Music, Radio and Podcasts
 
 * [Podbay](http://podbay.fm/) - Listen to any podcast online, individual episodes can be downloaded.
