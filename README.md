@@ -312,6 +312,7 @@ To save the world from creating user accounts and installing software applicatio
 * [WeGoWhen](https://wegowhen.com) - Finds the dates a group can travel together: everyone taps the days they are free and it ranks the consecutive date ranges that fit the most people. Days only, so no time-of-day scheduling.
 * [Zero Dollar Domains](https://arynjennen1989-stack.github.io/) - Live RDAP hunter for unused cheap TLD names plus a catalog of still-free domain and subdomain programs. No signup. Not an expired-.com dump.
 * [BarcodeGen](https://www.barcodegen.net) - Free online barcode generator supporting 35+ formats including Code 128, EAN-13, QR Code, and Data Matrix with bulk generation and PNG/SVG download.
+* [VixWall LED Panel Count Calculator](https://vixwall.com/tools/led-panel-count-calculator) - Free no-login browser tool that snaps target LED video wall width and height (ft/m) to whole modular cabinets across 6 indoor, rental, and outdoor formats and 9 pixel pitches (P1.25-P10.0) with resolution, weight, flight cases, and PDF export.
 
 
 ### Miscellaneous
